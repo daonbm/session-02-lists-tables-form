@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+    <h3>Đăng ký</h3>
+    <form action="./lists.html" method="post">
+        <label for="username">Tài khoản: </label><br>
+        <input type="text" id="username" name="username" placeholder="Vui lòng nhập tài khoản"><br>
+
+        <label for="password">Mật khẩu: </label><br>
+        <input type="password" id="password" name="password" placeholder="Vui lòng nhập mật khẩu"><br>
+
+        <label for="email">Email: </label><br>
+        <input type="email" id="email" name="email" placeholder="Vui lòng nhập email"><br>
+
+        <label for="phone">Số điện thoại: </label><br>
+        <input type="tel" id="phone" name="phone" placeholder="Vui lòng nhập số điện thoại"><br>
+
+        <label for="avatar">Ảnh đại diện: </label><br>
+        <input type="file" id="avatar" name="avatar"><br>
+
+        <label for="dob">Ngày sinh: </label><br>
+        <input type="date" id="dob" name="dob"><br>
+
+        <label for="hob">Giờ sinh: </label><br>
+        <input type="time" id="hob" name="hob"><br>
+
+        <label for="age">Tuổi: </label><br>
+        <input type="number" id="age" name="age" placeholder="Vui lòng nhập tuổi"><br>
+
+        <label for="search">Tìm khóa học: </label><br>
+        <input type="search" id="search" name="search" placeholder="Nhập tên khóa học để tìm kiếm"><br>
+
+        <label for="courses">Tên khóa học: </label><br>
+        <select name="courses" id="courses">
+            <option value="web-design">Thiết kế Web</option>
+            <option value="js-programming">Lập trình JS</option>
+            <option value="reactjs-programming">Lập trình ReactJS</option>
+        </select>
+        <br>
+
+        <label for="gender">Giới tính: </label><br>
+        <input type="radio" name="gender" value="Men">Nam<br>
+        <input type="radio" name="gender" value="Women">Nữ<br>
+
+        <label for="hobby">Sở thích: </label><br>
+        <input type="checkbox" name="hobby" value="coding">Lập trình<br>
+        <input type="checkbox" name="hobby" value="reading">Đọc sách<br>
+        <input type="checkbox" name="hobby" value="listenning">Nghe nhạc<br>
+        
+        <label for="notes">Ghi chú: </label><br>
+        <textarea cols="35" rows="3" name="notes" placeholder="Vui lòng nhập ghi chú"></textarea><br>
+
+        <input type="submit" value="Đăng ký">
+        <input type="reset" value="Xóa dữ liệu nhập">
+    </form>
+</body>
+</html>

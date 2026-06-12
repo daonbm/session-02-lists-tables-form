@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table, tr, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <h2>Doanh thu quý 1</h2>
+    <table>
+        <caption>Doanh thu quý 1</caption>
+        <tr>
+            <th scope="col">Tháng 1</th>
+            <th scope="col">Tháng 2</th>
+            <th scope="col">Tháng 3</th>
+        </tr>
+        <tr>
+            <td rowspan="2">80,000,000</td>
+            <td>80,000,000</td>
+            <td>100,000,000</td>
+        </tr>
+        <tr>
+            <!-- <td>80,000,000</td> -->
+            <td>70,000,000</td>
+            <td>95,000,000</td>
+        </tr>
+        <tr>
+            <td colspan="3">Tổng doanh thu quý 1: 505,000,000</td>
+            <!-- <td>Tổng doanh thu quý 1: 505,000,000</td>
+            <td>Tổng doanh thu quý 1: 505,000,000</td> -->
+        </tr>
+    </table>
+</body>
+</html>
